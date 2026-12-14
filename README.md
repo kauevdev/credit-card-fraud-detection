@@ -92,6 +92,7 @@ SHAP calculado no XGBoost, numa amostra com todas as fraudes do teste e 2.000 tr
 - **Random Forest no Pipeline com limiar ajustado**, uma das ideias para evoluir.
 - **GridSearchCV com várias métricas registradas:** escolhe pelo recall, como pede o desafio, mas mostra precision, F1 e Average Precision de cada combinação para evidenciar o custo dessa escolha.
 - **SHAP com gráfico waterfall de uma transação individual**, explicando por que aquela fraude foi marcada.
+- - **Uso de IA como apoio:** desenvolvi o notebook seguindo as aulas e usei o Claude (IA da Anthropic) para revisar o código, completar as etapas finais e ajudar na redação das interpretações. Executei tudo com a base real, validei cada resultado e as decisões do modelo (métricas, limiar e modelo final) estão justificadas no notebook.
 
 ## Como executar
 
